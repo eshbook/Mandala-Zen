@@ -6,9 +6,16 @@ export interface MandalaLayer {
 export interface MandalaDefinition {
   id: string;
   name: string;
-  difficulty: 'easy' | 'medium' | 'hard';
+  difficulty: "easy" | "medium" | "hard";
+  category: "geometric" | "floral" | "star" | "abstract" | "crystal" | "all";
   viewBox: string;
   paths: MandalaLayer[];
+}
+
+export interface ColoringHistoryEntry {
+  pathId: string;
+  color: string;
+  timestamp: number;
 }
 
 export interface UserArtwork {
@@ -20,6 +27,7 @@ export interface UserArtwork {
   createdAt: number;
   updatedAt: number;
   synced: boolean;
+  coloringHistory?: ColoringHistoryEntry[];
 }
 
 export interface UserProgress {

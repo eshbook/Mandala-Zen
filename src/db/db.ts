@@ -1,15 +1,15 @@
-import Dexie, { Table } from 'dexie';
-import { UserArtwork, UserProgress } from '../types';
+import Dexie, { Table } from "dexie";
+import { UserArtwork, UserProgress } from "../types";
 
 export class MandalaDatabase extends Dexie {
   artworks!: Table<UserArtwork, string>;
   progress!: Table<UserProgress, string>;
 
   constructor() {
-    super('MandalaDB');
+    super("MandalaDB");
     this.version(1).stores({
-      artworks: 'id, userId, mandalaId, completed, updatedAt, synced',
-      progress: 'userId, lastActivity'
+      artworks: "id, userId, mandalaId, completed, updatedAt, synced",
+      progress: "userId, lastActivity",
     });
   }
 }

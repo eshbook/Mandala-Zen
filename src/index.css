@@ -1,1 +1,18 @@
 @import "tailwindcss";
+
+@theme {
+  --color-brand-earth: #3f3929;
+  --color-brand-sky: #6c92b6;
+  --color-brand-sun: #edc363;
+  --color-brand-leaf: #a2a915;
+  --color-brand-forest: #547131;
+}
+
+/* CSS Brand Guidelines Documentation
+ * 
+ * --color-brand-earth: #3F3929 - Deep brown/olive, use for dark text or deep contrast backgrounds
+ * --color-brand-sky: #6C92B6 - Muted blue, use for calm accents or secondary buttons
+ * --color-brand-sun: #EDC363 - Golden yellow, use for highlights, warnings, or active states
+ * --color-brand-leaf: #A2A915 - Light olive green, use for vibrant accents, success states, or primary calls to action
+ * --color-brand-forest: #547131 - Dark green, use for primary branding, headers, and solid action buttons
+ */
