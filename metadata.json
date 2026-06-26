@@ -1,0 +1,6 @@
+{
+  "name": "Mandala Zen",
+  "description": "A mindful coloring app for all ages with intricate mandalas, cloud sync, progress tracking, and offline support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
